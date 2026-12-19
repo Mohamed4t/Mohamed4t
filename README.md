@@ -1,13 +1,14 @@
 <h1 align="center">Hi 👋, I'm Mohamed</h1>
-<h3 align="center">Junior Full-Stack Developer | Learning & Building</h3>
+<h2 align="center">Junior Full-Stack Web Developer (Frontend & Backend)</h2>
 
-- 🌱 I’m currently learning **JavaScript, PHP, React, Laravel, MySQL**
-
-- 👯 I’m looking to collaborate on **🌐 Web Development Projects**
-
-- 💬 Ask me about **Web Development**
-
-- 📫 How to reach me **mohamed.oueldelghaba@gmail.com**
+- 💻 Passionate about **Web Development and Problem Solving**
+- 🌱 Currently exploring **React, Laravel and Database Management**
+- 🚀 Building my skills through **Real-World Web Development Projects**
+- 🤝 Open to **Collaboration and Open Source Contributions**
+- 🎯 Focused on **Writing Clean Code and Creating Responsive Web Applications**
+- 💬 Let's talk about **JavaScript, PHP, React, Laravel and MySQL**
+- 📫 Get in touch [**mohamed.oueldelghaba@gmail.com**](mailto:mohamed.oueldelghaba@gmail.com)
+- ⚡ Fun fact **I learn best by building things and breaking them along the way!**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
